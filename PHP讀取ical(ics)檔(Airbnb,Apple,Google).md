@@ -8,10 +8,11 @@ PHP 讀取ical(ics)檔(airbnb,apple,google)
 
 爬文了很多，最後找到相關資訊，稍加修改為以下
 
-// ical 來的 url
+*ical 來的 url
 `$ical_url = 'https://www.airbnb.jp/calendar/ical/15875535.ics?s=33084938c04d2536e45bf54783ced030';`
 
 // 這一段是非常重要的解析部份，少了這段file_get_contents會怎麼讀都讀不出個所以然
+
 `$ctx = stream_context_create(array(
 'http' => array(
 'method' => 'GET',
